@@ -1,1 +1,11 @@
-Welcome to the timesketch wiki!
+### Documentation
+#### Installation
+1. [Install Elasticsearch](InstallElasticsearch)
+2. [Install Timesketch](InstallTimesketch)
+
+#### User guide
+* [Introduction](Documentation/UserGuideIntroduction)
+* [Create sketch](Documentation/UserGuideCreateSketch)
+* [Add timelines](Documentation/UserGuideAddTimelines)
+* [Query](Documentation/UserGuideQuery)
+* [Save view](Documentation/UserGuideSaveView)

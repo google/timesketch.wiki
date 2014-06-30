@@ -4,8 +4,8 @@
 2. [Install Timesketch](InstallTimesketch)
 
 #### User guide
-* [Introduction](Documentation/UserGuideIntroduction)
-* [Create sketch](Documentation/UserGuideCreateSketch)
-* [Add timelines](Documentation/UserGuideAddTimelines)
-* [Query](Documentation/UserGuideQuery)
-* [Save view](Documentation/UserGuideSaveView)
+* [Introduction](UserGuideIntroduction)
+* [Create sketch](UserGuideCreateSketch)
+* [Add timelines](UserGuideAddTimelines)
+* [Query](UserGuideQuery)
+* [Save view](UserGuideSaveView)

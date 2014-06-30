@@ -1,5 +1,3 @@
-### Documentation
-#### Installation
-
 [Installation](Installation)
+[User Guide](UserGuide)
 

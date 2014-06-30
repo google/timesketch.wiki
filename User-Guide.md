@@ -1,4 +1,3 @@
-#### User guide
 * [Introduction](UserGuideIntroduction)
 * [Create sketch](UserGuideCreateSketch)
 * [Add timelines](UserGuideAddTimelines)

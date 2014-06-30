@@ -1,3 +1,3 @@
 [Installation](Installation)
-[User Guide](UserGuide)
+[User Guide](User-Guide)
 

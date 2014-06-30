@@ -1,6 +1,6 @@
 ### Documentation
 #### Installation
-1. [Install Elasticsearch](Documentation/InstallElasticsearch)
+1. [Install Elasticsearch](InstallElasticsearch)
 2. [Install Timesketch](Documentation/InstallTimesketch)
 
 #### User guide

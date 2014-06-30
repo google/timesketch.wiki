@@ -1,3 +1,4 @@
 * [Installation](Installation)
-* [User Guide](User-Guide)
+* [Users guide](Users-Guide)
+* [Developers guide](Developers-Guide)
 

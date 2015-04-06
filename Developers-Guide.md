@@ -7,7 +7,7 @@ The code is easy to maintain and understand. As a developer you'll sometimes fin
 With the code review process we ensure that at least two eyes looked over the code in hopes of finding potential bugs or errors (before they become bugs and errors). This also improves the overall code quality and makes sure that every developer knows to (largely) expect the same coding style.
 
 #### Style guide
-We primarily follow the Google Python Style Guide. Various plaso specific additions/variations are:
+We primarily follow the [Google Python Style Guide](https://google-styleguide.googlecode.com/svn/trunk/pyguide.html). Various Timesketch specific additions/variations are:
 
 * Quote strings as ' or """ instead of "
 * Textual strings should be Unicode strings and hence defined as u'string'
@@ -16,4 +16,6 @@ Use positional or parameter format specifiers with typing e.g. '{0:s}' or '{text
 * Use "cls" as the name of the class variable in preference of "klass"
 * When catching exceptions use "as exception:" not some alternative form like "as error:" or "as details:"
 * Use textual pylint overrides e.g. "# pylint: disable=no-self-argument" instead of "# pylint: disable=E0213". For a list of overrides see: http://docs.pylint.org/features.html
+
+
 

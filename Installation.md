@@ -26,18 +26,26 @@ The configuration for Elasticsearch is located in /etc/elasticsearch/elasticsear
     $ sudo pip install .
     $ sudo cp timesketch.conf /etc/
 
+**Edit timesketch.conf**
 
-Generate a SECRET_KEY and add to /etc/timesketch.conf
+Generate a secret key and configure SECRET_KEY in /etc/timesketch.conf
 
     $ openssl rand -base64 32
-
+    
 Choose where to store your database, e.g. SQLite:
 
     SQLALCHEMY_DATABASE_URI = u'sqlite:////var/lib/timesketch/timesketch.db'
 
+Configure where your Elasticsearch server is reachable:
+
+    ELASTIC_HOST = u'127.0.0.1'
+    ELASTIC_PORT = 9200
+
 Add user to Timesketch:
 
     $ tsctl add_user -u <username>
+
+**Add the first user and start server**
 
 Start the HTTP server:
 

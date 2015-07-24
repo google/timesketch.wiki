@@ -24,11 +24,9 @@ You need to enable Groove scripting. Add the following line at the end of elasti
  
 #### Install Timesketch
 
-    $ apt-get install python-pip python-dev git
-    $ git clone https://github.com/google/timesketch.git
-    $ cd timesketch
-    $ sudo pip install .
-    $ sudo cp timesketch.conf /etc/
+    $ apt-get install python-pip python-dev
+    $ sudo pip install timesketch
+    $ sudo cp /usr/share/timesketch/timesketch.conf /etc/
 
 **Edit timesketch.conf**
 

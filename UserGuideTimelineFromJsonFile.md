@@ -20,4 +20,4 @@ Then you can create a new Timesketch timeline from the file:
 
     $ tsctl json2ts --name my_timeline --file timeline.json
 
-NOTE: The whole file will be read into memory, so this dos not scale to very large file. We plan on creating a CSV importer for this purpose.
+NOTE: The whole file will be read into memory, so this dos not scale to very large files. We plan on creating a CSV importer for this purpose.

@@ -28,7 +28,7 @@ You need to enable Groove scripting. Add the following line at the end of elasti
     $ sudo pip install timesketch
     $ sudo cp /usr/share/timesketch/timesketch.conf /etc/
 
-**Edit timesketch.conf**
+**Configure Timesketch**
 
 Generate a secret key and configure SECRET_KEY in /etc/timesketch.conf
 

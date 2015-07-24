@@ -18,6 +18,10 @@ Install the downloaded Elasticsearch DEB
 This is up to your specific environment, but if you run elasticsearch on the same host as Timesketch you should lock it down to only listen to localhost.
 The configuration for Elasticsearch is located in /etc/elasticsearch/elasticsearch.yml
 
+You need to enable Groove scripting. Add the following line at the end of elasticsearch.yml:
+
+    script.groovy.sandbox.enabled: true    
+ 
 #### Install Timesketch
 
     $ apt-get install python-pip python-dev git

@@ -10,6 +10,7 @@ Install Java (Elasticsearch is written in Java)
     $ sudo apt-get install openjdk-7-jre-headless
 
 Install the downloaded Elasticsearch DEB
+**NOTE: Elasticsearch version 2.x is NOT yet compatible with Timesketch. We are working on it, but for now please install the latest 1.x release.**
 
     $ sudo dpkg -i elasticsearchXXX.deb
 
@@ -24,9 +25,9 @@ You need to enable Groove scripting. Add the following line at the end of elasti
  
 #### Install Timesketch
 
-    $ apt-get install python-pip python-dev
+    $ apt-get install python-pip python-dev libffi-dev
     $ sudo pip install timesketch
-    $ sudo cp /usr/share/timesketch/timesketch.conf /etc/
+    $ sudo cp /usr/local/share/timesketch/timesketch.conf /etc/
 
 **Configure Timesketch**
 

@@ -24,6 +24,10 @@ You need to enable Groove scripting. Add the following line at the end of elasti
 
     script.groovy.sandbox.enabled: true    
  
+Make sure that Elasticsearch is started on boot:
+    
+    sudo update-rc.d elasticsearch defaults
+
 #### Install Timesketch
 
     $ apt-get install python-pip python-dev libffi-dev

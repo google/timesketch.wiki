@@ -2,9 +2,6 @@ This installation guide is based on Ubuntu 14.04LTS.
 
 #### Install Elasticsearch
 
-Download the DEB from the official site:
-https://www.elastic.co/downloads/elasticsearch
-
 Install Java (Elasticsearch is written in Java)
 
     $ sudo apt-get install openjdk-7-jre-headless

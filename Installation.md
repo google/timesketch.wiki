@@ -10,6 +10,7 @@ Install Java (Elasticsearch is written in Java)
     $ sudo apt-get install openjdk-7-jre-headless
 
 Install the downloaded Elasticsearch DEB
+
 **NOTE: Elasticsearch version 2.x is NOT yet compatible with Timesketch. We are working on it, but for now please install the latest 1.x release.**
 
     $ sudo dpkg -i elasticsearchXXX.deb

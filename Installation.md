@@ -13,6 +13,9 @@ Install the downloaded Elasticsearch DEB
 
 **NOTE: Elasticsearch version 2.x is NOT yet compatible with Timesketch. We are working on it, but for now please install the latest 1.x release.**
 
+Currently, 1.7.2 is the latest 1.x release:
+https://www.elastic.co/downloads/past-releases/elasticsearch-1-7-2
+
     $ sudo dpkg -i elasticsearchXXX.deb
 
 **Configure Elasticsearch**

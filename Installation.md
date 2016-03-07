@@ -40,7 +40,7 @@ Generate a secret key and configure SECRET_KEY in /etc/timesketch.conf
 
     $ openssl rand -base64 32
     
-Choose where to store your database, e.g. SQLite:
+In the timesketch.conf file, choose where to store your database, e.g. SQLite:
 
     SQLALCHEMY_DATABASE_URI = u'sqlite:////var/lib/timesketch/timesketch.db'
 

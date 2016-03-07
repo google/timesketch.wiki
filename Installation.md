@@ -39,8 +39,9 @@ Make sure that Elasticsearch is started on boot:
 Generate a secret key and configure SECRET_KEY in /etc/timesketch.conf
 
     $ openssl rand -base64 32
-    
-In the timesketch.conf file, choose where to store your database, e.g. SQLite:
+
+**In the timesketch.conf file, edit the follwing:**    
+Choose where to store your database, e.g. SQLite:
 
     SQLALCHEMY_DATABASE_URI = u'sqlite:////var/lib/timesketch/timesketch.db'
 
@@ -49,7 +50,7 @@ Configure where your Elasticsearch server is reachable:
     ELASTIC_HOST = u'127.0.0.1'
     ELASTIC_PORT = 9200
 
-Add user to Timesketch:
+Add user to Timesketch, run this on the command line:
 
     $ tsctl add_user -u <username>
 
@@ -57,6 +58,6 @@ Add user to Timesketch:
 
 Start the HTTP server:
 
-    $ tsctl runserver
+    $ tsctl runserver -h localhost -p 5000
 
 Go to http://localhost:5000/

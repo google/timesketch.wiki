@@ -1,2 +1,2 @@
-* [Create timeline from JSON file](UserGuideTimelineFromJsonFile)
+* [Create timeline from JSON/CSV file](UserGuideTimelineFromFile)
 * [Enable Plaso upload feature](UserGuidePlasoUpload)

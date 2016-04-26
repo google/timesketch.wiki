@@ -1,10 +1,21 @@
-You can now ingest timeline data from a JSON file. The format of the objects need a couple of mandatory attributes:
+You can ingest timeline data from a JSON or CSV file. You can have any number of attributes/columns as you wish but there are some mandatory fields that Timeksketch needs in order to render the events in the UI.
+
+**These are:**
 * message
 * timestamp
 * datetime
 * timestamp_desc
 
-Example:
+## Example CSV file
+You need to provide the CSV header with the column names as the first line in the file.
+
+    message,timestamp,datetime,timestamp_desc,extra_field_1,extra_field_2
+    A message,123456789,2015-07-24T19:01:01+00:00,Write time,foo,bar
+    ...
+
+
+## Example JSON file
+NOTE: In order to import a file in JSON format we must read in the whole file in memory. This is not optimal if the file to be imported is big. In that case you should convert it to a CSV file and import that.
 
     [
      {
@@ -12,12 +23,13 @@ Example:
       "timestamp": 123456789,
       "datetime": "2015-07-24T19:01:01+00:00",
       "timestamp_desc": "Write time",
+      "extra_field_1": "foo",
+      "extra_field_2": "bar",
      },
      ...
     ]
 
 Then you can create a new Timesketch timeline from the file:
 
+    $ tsctl csv2ts --name my_timeline --file timeline.csv
     $ tsctl json2ts --name my_timeline --file timeline.json
-
-NOTE: The whole file will be read into memory, so this dos not scale to very large files. We plan on creating a CSV importer for this purpose.

@@ -1,4 +1,11 @@
-This installation guide is based on Ubuntu 14.04LTS.
+This installation guide is based on Ubuntu 14.04LTS Server edition.
+
+#### Install Ubuntu
+Follow the installation guide for Ubuntu and install the base system.
+After the installation is done, login and update the system.
+
+    $ sudo apt-get update
+    $ sudo apt-get dist-upgrade
 
 #### Install Elasticsearch
 
@@ -6,58 +13,83 @@ Install Java (Elasticsearch is written in Java)
 
     $ sudo apt-get install openjdk-7-jre-headless
 
-Install the downloaded Elasticsearch DEB
+Add the official package repository for Elasticsearch
 
-**NOTE: Elasticsearch version 2.x is NOT yet compatible with Timesketch. We are working on it, but for now please install the latest 1.x release.**
+    $ sudo wget -qO - https://packages.elastic.co/GPG-KEY-elasticsearch | sudo apt-key add -
+    $ echo "deb https://packages.elastic.co/elasticsearch/2.x/debian stable main" | sudo tee -a /etc/apt/sources.list.d/elasticsearch-2.x.list
+    $ sudo apt-get update
 
-Currently, 1.7.2 is the latest 1.x release:
-https://www.elastic.co/downloads/past-releases/elasticsearch-1-7-2
+Finally install Elasticsearch:
 
-    $ sudo dpkg -i elasticsearchXXX.deb
+    $ sudo apt-get install elasticsearch
 
 **Configure Elasticsearch**
 
 This is up to your specific environment, but if you run elasticsearch on the same host as Timesketch you should lock it down to only listen to localhost.
 The configuration for Elasticsearch is located in /etc/elasticsearch/elasticsearch.yml
 
-You need to enable Groove scripting. Add the following line at the end of elasticsearch.yml:
+You need to enable scripting. Add the following line at the end of elasticsearch.yml:
 
-    script.groovy.sandbox.enabled: true    
- 
+    For Elasticsearch 1.x: script.groovy.sandbox.enabled: true
+    For Elasticsearch 2.x: script.inline: on
+
 Make sure that Elasticsearch is started on boot:
     
     sudo update-rc.d elasticsearch defaults
 
+#### Install PostgreSQL
+
+    $ sudo apt-get install postgresql
+    $ sudo apt-get install python-psycopg2
+
+**Configure PostgreSQL**
+
+    $ vim /etc/postgresql/9.3/main/pg_hba.conf
+
+Configure PostgreSQL to allow the timesketch user to authenticate and use the database:
+
+    local   all             timesketch                              md5
+
+Then you need to restart PostgreSQL:
+
+    $ /etc/init.d/postgresql restart
+
 #### Install Timesketch
 
+Now it is time to install Timesketch. First we need to install some dependencies:
+
     $ apt-get install python-pip python-dev libffi-dev
+
+Then install Timesketch itself:
+
     $ sudo pip install timesketch
-    $ sudo cp /usr/local/share/timesketch/timesketch.conf /etc/
 
 **Configure Timesketch**
+
+Copy the configuration file to /etc and configure it. The file is well commented and it should be pretty straight forward.
+
+    $ sudo cp /usr/local/share/timesketch/timesketch.conf /etc/
+    $ sudo chmod 600 /etc/timesketch.conf
 
 Generate a secret key and configure SECRET_KEY in /etc/timesketch.conf
 
     $ openssl rand -base64 32
 
-**In the timesketch.conf file, edit the follwing:**    
-Choose where to store your database, e.g. SQLite:
+Create SQL database user and database:
 
-    SQLALCHEMY_DATABASE_URI = u'sqlite:////var/lib/timesketch/timesketch.db'
+    $ sudo -u postgres createuser -d -P -R -S timesketch
+    $ sudo -u postgres createdb -O timesketch timesketch
+    
+In the timesketch.conf file, edit the follwing using the username and password you used in the previous step:
 
-Configure where your Elasticsearch server is reachable:
+    SQLALCHEMY_DATABASE_URI = u'postgresql://<USERNAME>:<PASSWORD>@localhost/timesketch'
 
-    ELASTIC_HOST = u'127.0.0.1'
-    ELASTIC_PORT = 9200
-
-Add user to Timesketch, run this on the command line:
+Add the first user
 
     $ tsctl add_user -u <username>
 
-**Add the first user and start server**
+Start the HTTP server (**NOTE: This is unencrypted. Use SSL for production deployments**):
 
-Start the HTTP server:
+    $ tsctl runserver -h 0.0.0.0 -p 5000
 
-    $ tsctl runserver -h localhost -p 5000
-
-Go to http://localhost:5000/
+Go to http://<SERVER IP>:5000/

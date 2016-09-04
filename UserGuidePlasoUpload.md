@@ -1,6 +1,18 @@
 ### Enable uploading and processing of Plaso storage files
 
-With the release of Timesketch 2015.7 came the possibility to enable a upload feature of Plaso storage files. To enable this you need to do a couple of things.
+To enable a upload feature of Plaso storage files. There are a couple of things to do.
+
+**Install Plaso**
+
+NOTE: Due to changes in the format of the Plaso storage file you need to run the development version of Plaso. This requirement will go away as soon as Plaso 1.5.0 is released.
+
+Following the official Plaso documentation:
+https://github.com/log2timeline/plaso/wiki/Ubuntu-Packaged-Release
+    
+    $ sudo add-apt-repository universe
+    $ sudo add-apt-repository ppa:gift/dev
+    $ sudo apt-get update
+    $ sudo apt-get install python-plaso
 
 **Install Redis**
 

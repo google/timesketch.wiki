@@ -4,7 +4,7 @@ To enable a upload feature of Plaso storage files. There are a couple of things 
 
 **Install Plaso**
 
-NOTE: Due to changes in the format of the Plaso storage file you need to run the development version of Plaso. This requirement will go away as soon as Plaso 1.5.0 is released.
+NOTE: Due to changes in the format of the Plaso storage file you need to run the latest version of Plaso (>=1.5.0).
 
 Following the official Plaso documentation:
 https://github.com/log2timeline/plaso/wiki/Ubuntu-Packaged-Release

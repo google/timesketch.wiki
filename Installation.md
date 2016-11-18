@@ -30,10 +30,10 @@ Finally install Elasticsearch:
 This is up to your specific environment, but if you run elasticsearch on the same host as Timesketch you should lock it down to only listen to localhost.
 The configuration for Elasticsearch is located in /etc/elasticsearch/elasticsearch.yml
 
-You need to enable scripting. Add the following line at the end of elasticsearch.yml:
+You need to deploy two Groovy scripts. Copy the following two files to /etc/elasticsearch/scripts/:
 
-    For Elasticsearch 1.x: script.groovy.sandbox.enabled: true
-    For Elasticsearch 2.x: script.inline: on
+    https://raw.githubusercontent.com/google/timesketch/master/contrib/add_label.groovy
+    https://raw.githubusercontent.com/google/timesketch/master/contrib/toggle_label.groovy
 
 Make sure that Elasticsearch is started on boot:
     

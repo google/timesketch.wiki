@@ -1,4 +1,4 @@
-This installation guide is based on Ubuntu 14.04LTS Server edition.
+This installation guide is based on Ubuntu 16.04LTS Server edition.
 
 **NOTE: With this release (2016.7) we are not supporting using SQLite as the backend database anymore. This is due to difficulties with schema migrations.  Please move over to PostgreSQL instead. If you need to upgrade an already deployed Timesketch installation please reach out to the user list for help. New documentation on how to migrate will be up as soon as possible.**
 
@@ -13,7 +13,7 @@ After the installation is done, login and update the system.
 
 Install Java (Elasticsearch is written in Java)
 
-    $ sudo apt-get install openjdk-7-jre-headless
+    $ sudo apt-get install openjdk-8-jre-headless
 
 Add the official package repository for Elasticsearch
 

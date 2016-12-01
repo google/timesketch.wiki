@@ -1,7 +1,5 @@
 This installation guide is based on Ubuntu 16.04LTS Server edition.
 
-**NOTE: With this release (2016.7) we are not supporting using SQLite as the backend database anymore. This is due to difficulties with schema migrations.  Please move over to PostgreSQL instead. If you need to upgrade an already deployed Timesketch installation please reach out to the user list for help. New documentation on how to migrate will be up as soon as possible.**
-
 #### Install Ubuntu
 Follow the installation guide for Ubuntu and install the base system.
 After the installation is done, login and update the system.

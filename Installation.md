@@ -12,11 +12,13 @@ After the installation is done, login and update the system.
 Install Java (Elasticsearch is written in Java)
 
     $ sudo apt-get install openjdk-8-jre-headless
+    $ sudo apt-get install apt-transport-https
 
 Add the official package repository for Elasticsearch
+Ref: https://www.elastic.co/guide/en/elasticsearch/reference/5.0/deb.html
 
-    $ sudo wget -qO - https://packages.elastic.co/GPG-KEY-elasticsearch | sudo apt-key add -
-    $ echo "deb https://packages.elastic.co/elasticsearch/2.x/debian stable main" | sudo tee -a /etc/apt/sources.list.d/elasticsearch-2.x.list
+    $ wget -qO - https://artifacts.elastic.co/GPG-KEY-elasticsearch | sudo apt-key add -
+    $ echo "deb https://artifacts.elastic.co/packages/5.x/apt stable main" | sudo tee -a /etc/apt/sources.list.d/elastic-5.x.list
     $ sudo apt-get update
 
 Finally install Elasticsearch:
@@ -44,7 +46,7 @@ Make sure that Elasticsearch is started on boot:
 
 **Configure PostgreSQL**
 
-    $ vim /etc/postgresql/9.3/main/pg_hba.conf
+    $ vim /etc/postgresql/9.5/main/pg_hba.conf
 
 Configure PostgreSQL to allow the timesketch user to authenticate and use the database:
 

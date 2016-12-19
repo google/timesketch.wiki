@@ -1,7 +1,9 @@
-This installation guide is based on Ubuntu 16.04LTS Server edition.
+### Note: If you are upgrading from a previous Timesketch release, please see the [upgrading guide](Upgrading) instead.
+
+# Install Timesketch from scratch
 
 #### Install Ubuntu
-Follow the installation guide for Ubuntu and install the base system.
+This installation guide is based on Ubuntu 16.04LTS Server edition. Follow the installation guide for Ubuntu and install the base system.
 After the installation is done, login and update the system.
 
     $ sudo apt-get update

@@ -2,9 +2,15 @@ You can ingest timeline data from a JSON or CSV file. You can have any number of
 
 **These are:**
 * message
+ - String with an informative message of the event
 * timestamp
+ - Timestamp as microseconds since Unix epoch
 * datetime
+ - E.g: 2015-07-24T19:01:01+00:00
 * timestamp_desc
+ - String explaining what type of timestamp it is. E.g file created
+
+
 
 ## Example CSV file
 You need to provide the CSV header with the column names as the first line in the file.

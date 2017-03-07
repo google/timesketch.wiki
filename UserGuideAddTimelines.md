@@ -1,4 +1,4 @@
-You need to run version >= 1.3.0 Plaso on your Timesketch server. See the [official Plaso documentation](https://github.com/log2timeline/plaso/wiki/Ubuntu-Packaged-Release) for installing Plaso and it's dependencies. If you haven't installed Timesketch yet, take a look at the [installation instructions](https://github.com/google/timesketch/wiki/Installation).
+You need to run version >= 1.5.0 Plaso on your Timesketch server. See the [official Plaso documentation](https://github.com/log2timeline/plaso/wiki/Ubuntu-Packaged-Release) for installing Plaso and it's dependencies. If you haven't installed Timesketch yet, take a look at the [installation instructions](https://github.com/google/timesketch/wiki/Installation).
 
 When you have working installations of Timesketch and Plaso you can, from the command line, do: 
 

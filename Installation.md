@@ -33,7 +33,9 @@ You need to deploy two Groovy scripts. Copy the following two files to /etc/elas
 
 Make sure that Elasticsearch is started on boot:
     
-    sudo update-rc.d elasticsearch defaults
+    /bin/systemctl daemon-reload
+    /bin/systemctl enable elasticsearch.service
+    /bin/systemctl start elasticsearch.service
 
 #### Install PostgreSQL
 
@@ -42,7 +44,7 @@ Make sure that Elasticsearch is started on boot:
 
 **Configure PostgreSQL**
 
-    $ vim /etc/postgresql/9.5/main/pg_hba.conf
+    $ sudo vim /etc/postgresql/9.5/main/pg_hba.conf
 
 Configure PostgreSQL to allow the timesketch user to authenticate and use the database:
 
@@ -50,13 +52,13 @@ Configure PostgreSQL to allow the timesketch user to authenticate and use the da
 
 Then you need to restart PostgreSQL:
 
-    $ /etc/init.d/postgresql restart
+    $ sudo /etc/init.d/postgresql restart
 
 #### Install Timesketch
 
 Now it is time to install Timesketch. First we need to install some dependencies:
 
-    $ apt-get install python-pip python-dev libffi-dev
+    $ sudo apt-get install python-pip python-dev libffi-dev
 
 Then install Timesketch itself:
 

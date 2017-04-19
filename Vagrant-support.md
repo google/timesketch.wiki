@@ -20,8 +20,8 @@ Follow the official instructions [here](https://www.vagrantup.com/docs/installat
     $ tsctl runserver -h 0.0.0.0
 
 ### Access Timesketch
-Got to: http://127.0.0.1:5000/
-Login: spock/spock
+* Got to: http://127.0.0.1:5000/
+* Login: spock/spock
 
 ### How to test your installation
 1. You can now create your first sketch by pressing the green button on the middle of the page

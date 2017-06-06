@@ -1,6 +1,6 @@
 # Docker
 
-Timesketch has support for Docker. This is a convenient way of getting up and running with Timesketch.
+Timesketch has support for Docker. This is a convenient way of getting up and running.
 
 ### Install Docker
 Follow the official instructions [here](https://www.docker.com/community-edition)
@@ -14,7 +14,7 @@ Follow the official instructions [here](https://www.docker.com/community-edition
 
 ### Access Timesketch
 * Got to: http://127.0.0.1:5000/
-* Login: spock/spock
+* Login: admin/admin
 
 ### How to test your installation
 1. You can now create your first sketch by pressing the green button on the middle of the page

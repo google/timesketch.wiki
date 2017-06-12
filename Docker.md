@@ -2,6 +2,8 @@
 
 Timesketch has support for Docker. This is a convenient way of getting up and running.
 
+**NOTE: Upload feature is not yet supported. This needs Redis and Celery containers. PR welcome :)**
+
 ### Install Docker
 Follow the official instructions [here](https://www.docker.com/community-edition)
 

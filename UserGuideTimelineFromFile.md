@@ -13,11 +13,6 @@ You can ingest timeline data from a JSON or CSV file. You can have any number of
  - String explaining what type of timestamp it is. E.g file created
  - Ex: "Time created"
 
-**Nice attributes to add:**
-* data_type
- - String in the format (base:type)
- - Ex: browser:file_download
-
 ## Example CSV file
 You need to provide the CSV header with the column names as the first line in the file.
 

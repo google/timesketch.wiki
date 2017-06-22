@@ -1,6 +1,6 @@
 You can ingest timeline data from a JSON or CSV file. You can have any number of attributes/columns as you wish but there are some mandatory fields that Timeksketch needs in order to render the events in the UI.
 
-**These are:**
+**Mandatory fields:**
 * message
  - String with an informative message of the event
 * timestamp

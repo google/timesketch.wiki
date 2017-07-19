@@ -1,5 +1,3 @@
-# Vagrant
-
 Timesketch has support for Vagrant. This is a convenient way of getting up and running with Timesketch development, or just to test Timesketch.
 
 1. Install VirtualBox for your operating system 

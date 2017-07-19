@@ -2,9 +2,13 @@
 
 Timesketch has support for Vagrant. This is a convenient way of getting up and running with Timesketch development, or just to test Timesketch.
 
-1. Install Vagrant for your operating system
-2. Clone the Timesketch repository
-3. Create your Timesketch box
+1. Install VirtualBox for your operating system 
+2. Install Vagrant for your operating system
+3. Clone the Timesketch repository
+4. Create your Timesketch box
+
+### Install VirtualBox
+Follow the official instructions [here](https://www.virtualbox.org/wiki/Downloads)
 
 ### Install Vagrant
 Follow the official instructions [here](https://www.vagrantup.com/docs/installation/)

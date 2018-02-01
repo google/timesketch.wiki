@@ -8,18 +8,18 @@ Before we can use your code, you must sign the [Google Individual Contributor Li
 
 We use the github [fork and pull review process](https://help.github.com/articles/using-pull-requests) to review all contributions. First, fork the timesketch repository by following the [github instructions](https://help.github.com/articles/fork-a-repo). Then check out your personal fork:
 
-    $ git clone https://github.com/<username>/timesketch.git
+    git clone https://github.com/<username>/timesketch.git
 
 Add an upstream remote so you can easily keep up to date with the main repository:
 
 git remote add upstream https://github.com/google/timesketch.git
 To update your local repo from the main:
 
-    $ git pull upstream master
+    git pull upstream master
 
 Please follow the Style Guide and make your changes. Once you're ready for review make sure the tests pass:
 
-    $ python ./utils/run_tests.sh
+    python ./utils/run_tests.sh
 
 Commit your changes to your personal fork and then use the GitHub Web UI to create and send the pull request. We'll review and merge the change.
 

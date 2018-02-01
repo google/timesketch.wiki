@@ -2,7 +2,10 @@ You need to run version >= 1.5.0 Plaso on your Timesketch server. See the [offic
 
 When you have working installations of Timesketch and Plaso you can, from the command line, do: 
 
-    $ psort.py -o timesketch -h
+    psort.py -o timesketch -h
+
+Output:
+
     Optional arguments for output modules:
       --name NAME           The name of the timeline in Timesketch. Default:
                             hostname if present in the storage file. If no
@@ -17,7 +20,10 @@ All of the above arguments are optional. If you don't provide a name for your ti
 
 So all that is needed is:
 
-    $ psort.py -o timesketch dump.plaso
+    psort.py -o timesketch dump.plaso
+
+Output: 
+
     [INFO] Timeline name: machine1
     [INFO] Index: 206a36873cc140c1958a7d20fcd14dba
     [INFO] Starting new HTTP connection (1): 192.168.34.19

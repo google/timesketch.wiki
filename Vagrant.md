@@ -12,14 +12,16 @@ Follow the official instructions [here](https://www.virtualbox.org/wiki/Download
 Follow the official instructions [here](https://www.vagrantup.com/docs/installation/)
 
 ### Clone Timesketch
-    $ git clone https://github.com/google/timesketch.git
+    git clone https://github.com/google/timesketch.git
 
 ### Create Timesketch Vagrant box
-    $ cd timesketch/vagrant
-    $ vagrant up
-    .. wait until the installation process is complete
-    $ vagrant ssh
-    $ tsctl runserver -h 0.0.0.0
+    cd timesketch/vagrant
+    vagrant up
+
+Once the installation process is complete:
+
+    vagrant ssh
+    tsctl runserver -h 0.0.0.0
 
 ### Access Timesketch
 * Got to: http://127.0.0.1:5000/

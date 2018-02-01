@@ -39,5 +39,5 @@ NOTE: In order to import a file in JSON format we must read in the whole file in
 
 Then you can create a new Timesketch timeline from the file:
 
-    $ tsctl csv2ts --name my_timeline --file timeline.csv
-    $ tsctl json2ts --name my_timeline --file timeline.json
+    tsctl csv2ts --name my_timeline --file timeline.csv
+    tsctl json2ts --name my_timeline --file timeline.json

@@ -18,6 +18,17 @@ Follow the official instructions [here](https://www.vagrantup.com/docs/installat
     cd timesketch/vagrant
     vagrant up
 
+#### Windows 10 notes: enabling virtualization
+
+It can happen that your Windows machine has virtualization disabled in BIOS. In this case you will get an error and won't be able to proceed to next step.
+To enable:
+1. Reboot your machine and press F10/F2 to enter BIOS.
+2. Go to CPU Settings.
+3. Look for Virtualization options.
+4. Enable, save and boot the machine.
+5. Retry
+    vagrant up
+
 Once the installation process is complete:
 
     vagrant ssh
@@ -34,3 +45,5 @@ Once the installation process is complete:
 
 ## Development
 The Timesketch source is installed in development mode (using pip install -e ..) so you can use your favourite text editor to edit the source code and it will be automatically reflected in your Vagrant box.
+
+
